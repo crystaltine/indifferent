@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "indifferent",
+  "version": "${version}",
+  "name": "Indifferent",
+  "description": "A challenge mod that redacts all textures, sounds, and text.",
+  "authors": ["Sescenti", "Crystaltine"],
+  "contact": {},
+  "license": "MIT-license",
+  "icon": "assets/indifferent/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.sescenti.indifferent.client.IndifferentDataGenerator"
+    ],
+    "client": [
+      "me.sescenti.indifferent.client.IndifferentClient"
+    ],
+    "main": [
+      "me.sescenti.indifferent.Indifferent"
+    ],
+    "modmenu" : [
+      "me.sescenti.indifferent.client.IndifferentModMenu"
+    ]
+  },
+  "mixins": [
+    "indifferent.mixins.json",
+    {
+      "config": "indifferent.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "modmenu": "*",
+    "cloth-config": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

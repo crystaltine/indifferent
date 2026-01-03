@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.sescenti.indifferent.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BiomeColorMixin",
+    "ParticleColorMixin",
+    "SoundSystemMixin",
+    "BiomeDebugHudEntryMixin",
+    "LookingAtBlockDebugHudEntryMixin",
+    "LookingAtFluidDebugHudEntryMixin",
+    "LookingAtEntityDebugHudEntryMixin",
+    "DyeColorMixin",
+    "SkyRenderingMixin",
+    "FogRendererMixin",
+    "BlockColorMixin",
+    "ExperienceOrbEntityRendererMixin",
+    "LightmapTextureManagerMixin",
+    "MapColorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
